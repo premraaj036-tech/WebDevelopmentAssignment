@@ -1,6 +1,91 @@
 <!DOCTYPE html>
-<html>
-<head><title>Web Development Assignment</title></head>
-<body><h1>Hello, GitHub!</h1></body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Assignment | Prem Raj Chaudhary</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f1f5f9; color: #1f2937; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; text-align: center; padding: 50px 20px; border-bottom: 6px solid #fbbf24; }
+    header h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    header p { margin: 4px 0; opacity: .95; }
+    nav { background: #0f172a; display: flex; justify-content: center; flex-wrap: wrap; }
+    nav a { color: #fff; text-decoration: none; padding: 14px 24px; font-weight: 600; transition: background .3s; }
+    nav a:hover { background: #fbbf24; color: #0f172a; }
+    main { max-width: 950px; margin: 30px auto; padding: 0 20px; }
+    section { background: #fff; border-radius: 10px; padding: 24px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-left: 6px solid #1e3a8a; }
+    h2 { margin-top: 0; color: #1e3a8a; }
+    table { border-collapse: collapse; width: 100%; }
+    td { padding: 10px; border-bottom: 1px solid #e5e7eb; }
+    td:first-child { font-weight: 700; width: 35%; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+    .tag { background: #eff6ff; border: 2px solid #bfdbfe; border-radius: 8px; padding: 14px; text-align: center; font-weight: 600; color: #1e3a8a; transition: transform .3s, background .3s; }
+    .tag:hover { transform: translateY(-5px); background: #dbeafe; }
+    .btn { display: inline-block; background: #1e3a8a; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 6px; margin: 4px 6px 4px 0; transition: background .3s; }
+    .btn:hover { background: #fbbf24; color: #0f172a; }
+    footer { background: #1e3a8a; color: #fff; text-align: center; padding: 18px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Full Stack Development Assignment</h1>
+    <p>Prem Raj Chaudhary | UID: 23BCS10840</p>
+    <p>Chandigarh University | B.E. Computer Science and Engineering</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#topics">Topics</a>
+    <a href="#git">Git Workflow</a>
+    <a href="#links">Links</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About This Project</h2>
+      <p>This page is part of my Full Stack Development assignment (Subject Code: 23CSH-309). It was created and published using Git and GitHub as required in Question 4 of the assignment.</p>
+      <table>
+        <tr><td>Name</td><td>Prem Raj Chaudhary</td></tr>
+        <tr><td>UID</td><td>23BCS10840</td></tr>
+        <tr><td>University</td><td>Chandigarh University</td></tr>
+        <tr><td>Degree</td><td>Bachelor of Engineering (B.E.)</td></tr>
+        <tr><td>Branch</td><td>Computer Science and Engineering</td></tr>
+        <tr><td>Subject</td><td>Full Stack Development (23CSH-309)</td></tr>
+      </table>
+    </section>
+
+    <section id="topics">
+      <h2>Topics Covered</h2>
+      <div class="grid">
+        <div class="tag">Web Development Basics</div>
+        <div class="tag">HTML</div>
+        <div class="tag">CSS</div>
+        <div class="tag">UNIX Shell (CLI)</div>
+        <div class="tag">Git and GitHub</div>
+      </div>
+    </section>
+
+    <section id="git">
+      <h2>Git Workflow Used</h2>
+      <ol>
+        <li><code>git init</code> to start a local repository</li>
+        <li><code>git add</code> and <code>git commit</code> to save changes</li>
+        <li><code>git remote add origin</code> to connect to GitHub</li>
+        <li><code>git push</code> to upload the work</li>
+        <li>GitHub Pages to publish this page online</li>
+      </ol>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <a class="btn" href="https://github.com/premraaj036-tech/WebDevelopmentAssignment" target="_blank">GitHub Repository</a>
+      <a class="btn" href="https://github.com/premraaj036-tech" target="_blank">My GitHub Profile</a>
+      <a class="btn" href="mailto:premraaj036@gmail.com">Email Me</a>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Prem Raj Chaudhary | Chandigarh University</footer>
+</body>
 </html>
-<p>Updated: added a paragraph.</p>
